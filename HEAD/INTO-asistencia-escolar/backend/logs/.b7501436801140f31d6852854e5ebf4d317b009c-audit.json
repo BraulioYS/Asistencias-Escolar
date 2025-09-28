@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "C:\\Users\\braul\\asistencia-escolar\\HEAD\\INTO-asistencia-escolar\\backend\\logs\\.b7501436801140f31d6852854e5ebf4d317b009c-audit.json",
+    "files": [
+        {
+            "date": 1756571016943,
+            "name": "C:\\Users\\braul\\asistencia-escolar\\HEAD\\INTO-asistencia-escolar\\backend\\logs\\error-2025-08-30.log",
+            "hash": "1c187d02e13535c7e4279964368eae1908d6ed192544e3bdc4ddbf8312b08873"
+        },
+        {
+            "date": 1756861599432,
+            "name": "C:\\Users\\braul\\asistencia-escolar\\HEAD\\INTO-asistencia-escolar\\backend\\logs\\error-2025-09-02.log",
+            "hash": "659cb65dce78bb2a9cb630cd2ba682d27b077093db3ac98006ce9ca381a017d1"
+        }
+    ],
+    "hashType": "sha256"
+}
